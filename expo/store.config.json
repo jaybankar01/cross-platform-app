@@ -1,0 +1,33 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Cross-Platform App",
+        "subtitle": "Sign in and get started",
+        "description": "Cross-Platform App is a starting point for a new mobile experience. Right now, the app opens to a simple home screen and a clear path back if you land somewhere that does not exist.\n\nSign in securely through a browser-based login that returns you straight to the app. Your session is stored safely on your device.\n\nThe interface is built for smooth, native-feeling navigation, with gentle animations and haptic feedback.\n\nThe app can also send notifications and let you pick images from your photo library when features that use them are in play.\n\nThis is an early version, and the experience is intentionally minimal.",
+        "keywords": [
+          "login",
+          "secure",
+          "starter",
+          "notifications",
+          "photos",
+          "haptics",
+          "navigation",
+          "animated",
+          "account"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Cross-Platform App",
+        "shortDescription": "A minimal app with secure sign-in and smooth, native-feeling navigation.",
+        "fullDescription": "This app is a clean starting point for a new mobile experience. It opens to a simple home screen, and if you ever land on a page that does not exist, a clear link takes you back home.\n\nSecure sign-in is handled through a browser-based login that returns you directly to the app. Your session is kept safely on your device, so you do not need to log in again every time you open it.\n\nNavigation feels smooth and responsive, with gentle animations, gradient visuals, and haptic feedback on supported devices. The layout adapts to different screen sizes and respects the safe areas of modern phones.\n\nThe app supports notifications, so it can keep you informed when features that rely on them are in use. It can also access your photo library, letting you choose images to share or attach.\n\nQuick actions let you jump to key areas straight from your home screen icon on supported devices.\n\nThis is an early, intentionally minimal version. It focuses on a reliable foundation: fast startup, safe account access, and a polished interface that is ready to grow."
+      }
+    }
+  }
+}
